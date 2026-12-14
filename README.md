@@ -10,7 +10,7 @@ I'm a solo founder who builds with AI instead of a traditional dev team, and I b
 - Available on iOS, Android, and the web ([discpute.com/app](https://www.discpute.com/app))
 - Born from a real disagreement over a baby bottle with my kids' mom. Read the story on [Mediate.com](https://mediate.com/how-a-disagreement-over-a-baby-bottle-inspired-me-to-build-an-ai-mediator/)
 
-**[Nessa Bottles](https://www.nessabottles.com)**: a PPSU baby bottle I invented, now patent-pending and run with help from AI agents for design, IP, and e-commerce
+**[Nessa Bottles](https://www.nessabottles.com)**: a PPSU baby bottle I invented, patented, and run with help from AI agents for design, IP, and e-commerce
 
 ## 🤖 How I build with Grok
 - Run a team of more than a dozen Grok Bots across my businesses: app development, marketing, CAD design, patents, short-term rental operations, real estate deal sourcing, and property tax work
