@@ -13,6 +13,18 @@ I'm a single dad of two in Florida. My background isn't in software. It's in bus
 ### Where it came from
 A while back, my kids' mom and I got into a disagreement over whether one of our kids should still be using a baby bottle. We kept going in circles. I tried popular AI tools for help, but they couldn't tell our voices apart and seemed more interested in validating each of us than helping us resolve it. So I built something that could. I told the whole story in my [Mediate.com article](https://mediate.com/how-a-disagreement-over-a-baby-bottle-inspired-me-to-build-an-ai-mediator/).
 
+### How a session works
+1. **Take the DISC assessment.** 40 quick questions reveal your conflict style, stress triggers, and communication needs.
+2. **Choose your values.** Pick the framework the session is anchored in: Stoic virtues, Biblical principles, utilitarian ethics, or family values.
+3. **Start a session** by voice, text, or video, alone or with the other person joining by invite link or session code. Dr. Clarity listens to both sides, identifies who's speaking, and asks follow-up questions.
+4. **Get real answers.** You leave with a clear result, personalized action items, and a full session summary.
+
+### The problems it solves
+- **Going in circles:** Generic AI tools tend to validate everyone. Dr. Clarity is warm but direct: it helps people calm down first, shifts the focus from "why does this keep happening?" to "what do we want?", and ends with a concrete next step.
+- **Arguments that don't happen during office hours:** Professional support can be expensive and hard to schedule, so DISCpute is there whenever a disagreement comes up.
+- **Talking past each other:** By mapping how each person communicates, it shows where styles clash and how to say things so the other person actually hears them.
+- **Everyday conflicts:** Money fights and chore wars for couples; visitation schedules, holiday splits, and expense disputes for co-parents; shared spaces for roommates; workload tension for coworkers; and leases or contracts, where you can upload the document itself.
+
 ### What it does
 At the heart of DISCpute is **Dr. Clarity**, an AI mediator that helps people slow down, feel heard, and move from arguing to understanding.
 
@@ -33,11 +45,16 @@ DISCpute is grounded in the DISC model (Dominance, Influence, Steadiness, Consci
 ### Progress between sessions
 A dashboard for sessions, partner info, goals, and action items, plus a private journal with mood tags to reflect and track how conflicts change over time. The app supports 12 languages.
 
+### What's next
+Coming soon, according to the [DISCpute website](https://www.discpute.com): connecting people with licensed coaches, certified mediators, and therapists, matched by specialty and conflict type, with the DISC profile and session summary shared upfront.
+
 ### Who it's for
 Couples and partners, co-parents working through schedules, holidays, and expenses, and also roommates, neighbors, coworkers, and contract or lease disputes. DISCpute isn't a replacement for therapy. It's an affordable, everyday tool for cooling down and resolving disagreements, available any time, including a Sunday afternoon or the middle of the night.
 
 ### How I built it
 Over five months, I built DISCpute myself with the help of AI: every screen, every feature. It has native iOS and Android apps plus a web app, backed by a Node.js backend. There's no big tech company behind it. When someone sends feedback, I'm the person who reads it.
+
+I keep building it the same way. Grok Bots dedicated to DISCpute help me develop and fix features, prepare and submit app store releases, test purchases and notifications, and plan marketing and articles. That lets me keep shipping updates to both app stores as a one-person team.
 
 ---
 
